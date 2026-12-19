@@ -1,9 +1,9 @@
-# Build step #1: build the React front end
-FROM node:16-alpine as build-step
+FROM node:24-alpine
 WORKDIR /app
 ENV PATH /app/node_modules/.bin:$PATH
+COPY ./ui/package.json ./ui/package-lock.json ./
+RUN npm ci
 COPY ./ui .
-RUN npm install
 
 EXPOSE 3000
 CMD ["npm", "start"]

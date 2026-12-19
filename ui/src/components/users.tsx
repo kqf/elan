@@ -10,7 +10,6 @@ export default function UserList() {
       const users = (await axios.get("/users/")).data;
       updateState(users);
     })();
-    // eslint-disable-next-line
   }, []);
 
   return (
