@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import Like from "./components/like";
 import { Lesson } from "./schemes";
 
