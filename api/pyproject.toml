@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "elan"
 version = "0.0.1"
+requires-python = ">=3.11"
 
 [project.scripts]
 elan = "app.config:main"

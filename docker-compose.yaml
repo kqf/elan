@@ -20,5 +20,7 @@ services:
       - 3000:3000
     volumes:
       - ./ui:/app
+      # Keep the image's Linux packages instead of the host's
+      - /app/node_modules
     depends_on:
       - elan-api

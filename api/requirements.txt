@@ -2,13 +2,13 @@ pytest
 click
 flask
 flask-cors
-flask-login
 Flask-SQLAlchemy
+sqlalchemy
 Flask-HTTPAuth
 flask-session
-pyjwt
 gunicorn
 apifairy
+flask-marshmallow
 marshmallow-sqlalchemy
 marshmallow-dataclass
 python-dotenv
